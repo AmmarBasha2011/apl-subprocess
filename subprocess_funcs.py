@@ -147,5 +147,5 @@ SUBPROCESS_HELP = [
 ]
 
 IMPORT_NAME = "subprocess"
-IMPORT_CHECK = "subprocess\."
+IMPORT_CHECK = r"subprocess\."
 IMPORT_STATEMENT = "import subprocess"
