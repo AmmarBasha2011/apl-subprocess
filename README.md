@@ -54,7 +54,6 @@
 | `STDOUT` | `subprocess.STDOUT` | دالة |
 | `DEVNULL` | `subprocess.DEVNULL` | دالة |
 | `CreationFlags` | `creationflags` | دالة |
-| `ShowWindow` | `subprocess.SW_HIDE` | دالة |
 | `تم_إنهاء` | `process.poll` | دالة |
 | `انتهى` | `process.poll` | دالة |
 | `نشط_أوامر` | `process.poll` | دالة |
