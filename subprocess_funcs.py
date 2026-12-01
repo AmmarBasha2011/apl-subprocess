@@ -49,7 +49,6 @@ SUBPROCESS_FUNCS = {
     
     # الخصائص الخاصة
     "CreationFlags": "creationflags",
-    "ShowWindow": "subprocess.SW_HIDE",
     
     # التحقق
     "تم_إنهاء": "process.poll",
