@@ -88,6 +88,8 @@
 | `call` | `subprocess.call` | دالة |
 | `getoutput` | `subprocess.getoutput` | دالة |
 | `getstatusoutput` | `subprocess.getstatusoutput` | دالة |
+| `أنشئ_عملية_أوامر` | `subprocess.Popen` | دالة |
+| `نفذ_أوامر` | `subprocess.run` | دالة |
 
 ## الملفات
 

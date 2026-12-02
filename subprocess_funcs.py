@@ -99,6 +99,8 @@ SUBPROCESS_FUNCS = {
     "call": "subprocess.call",
     "getoutput": "subprocess.getoutput",
     "getstatusoutput": "subprocess.getstatusoutput",
+    "أنشئ_عملية_أوامر": "subprocess.Popen",
+    "نفذ_أوامر": "subprocess.run",
 }
 
 SUBPROCESS_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(SUBPROCESS_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
